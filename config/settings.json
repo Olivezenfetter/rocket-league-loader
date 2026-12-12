@@ -1,0 +1,15 @@
+{
+  "build": "tegh-f474ad",
+  "stack": [
+    "bash",
+    "ruby",
+    "php"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 495,
+  "rev": "ybkv-8feb"
+}

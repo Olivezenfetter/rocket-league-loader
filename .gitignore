@@ -1,0 +1,7 @@
+# tegh-f474ad
+tmp/
+*.gem
+*.out
+*.log
+composer.lock
+# y226-471f

@@ -1,0 +1,17 @@
+[project]
+name = "rocket-league-loader"
+version = "0.3.0"
+description = "Sample preset printer for Rocket League"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+rocket-league-loader = "rocket_league_loader.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# csyv-8cc1

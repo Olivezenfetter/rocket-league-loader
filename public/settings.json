@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "RocketLeagueLoader": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "6nnu-68d4"
+}
